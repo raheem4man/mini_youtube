@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    transition: 1.5s;
+    }
+
+    body{
+        width: 100%;
+        height: 100vh;
+        background-color: whitesmoke;
+    }
+
+
+    header {
+        width: 100%;
+        height: 70px;
+        background-color: white;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+    }
+
+    header > nav{
+        display: flex;
+        gap: 40px;
+    }
+
+    .login{
+        color: red;
+    }
+
+    header > nav a{
+        color: black;
+    }
+
+    header > nav a:hover{
+        color: green;
+    }
+
+    header > span{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+  main{
+    width: 100%;
+    height:calc(100% -  110px) ;
+    display:flex ;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 50px;
+    background-color: whitesmoke;
+  }
+
+  main > section{
+    width: 100%;
+    background-color: white;
+  }
+  main > section > span{
+
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  main > section >  span >video{
+    width: 100%;
+   
+  }
+
+  main > section > span > button{
+    border: 2px solid red;
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+    main > section > span > button:hover{
+      background-color: black;
+      color: white;
+      border: black;
+      transform: scale(1.1);
+ 
+    }
+
+main > div {
+  width: 100%;
+  height: fit-content;
+  background-color: white;
+  gap: 50px;
+   display: flex;
+   flex-direction: column;
+   justify-content:flex-end;
+   align-items: flex-end;
+
+ margin-bottom: 50px;
+   padding-right: 40px; 
+  
+} 
+
+main > div > h1{
+padding-top: 20px;
+justify-self: center;
+}
+
+
+main > div > nav{
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+main > div > nav > span{
+  width: 100%;
+  height: 400px;
+  overflow: scroll;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+}
+
+footer{
+  width: 100%;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+} 
+
+footer >p{
+  color: black;
+}
+
+footer :hover{
+  color: red;
+  cursor: pointer;
+}
